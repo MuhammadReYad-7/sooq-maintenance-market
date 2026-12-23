@@ -1,0 +1,9 @@
+Supported language direction in the current interface:
+- Arabic: complete RTL MVP
+- English: planned header and public pages
+- French: planned public and account pages
+- German: planned public and account pages
+- Chinese: planned public and account pages
+- Japanese: planned public and account pages
+
+The next implementation step is to store translations in JSON files and switch the HTML via a language key.

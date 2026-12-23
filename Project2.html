@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102a43">
+  <title>سوق الصيانة | فنيون وخدمات موثوقة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/styles.css">
+  <script src="JS/script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="سوق الصيانة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M8 31V14l12-7 12 7v17"/><path d="M14 31V20h12v11M6 31h28"/><circle cx="20" cy="14" r="3"/></svg>
+        </span>
+        <span><strong>سوق الصيانة</strong><small>فنيون وخدمات موثوقة</small></span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+        <a class="active" href="#top" data-i18n="navHome">الرئيسية</a>
+        <a href="#services" data-i18n="navServices">الخدمات</a>
+        <a href="#professionals" data-i18n="navTechnicians">الفنيون</a>
+        <a href="#how-it-works" data-i18n="navHow">كيف يعمل؟</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="language-dropdown">
+          <button class="language-button" type="button" id="language-button" aria-label="تغيير اللغة" aria-haspopup="menu" aria-expanded="false">العربية <span>⌄</span></button>
+          <div class="language-menu" id="language-menu" role="menu" aria-label="اختر اللغة">
+            <button type="button" role="menuitem" data-lang="ar"><span>العربية</span><small>AR</small></button>
+            <button type="button" role="menuitem" data-lang="en"><span>English</span><small>EN</small></button>
+            <button type="button" role="menuitem" data-lang="fr"><span>Français</span><small>FR</small></button>
+            <button type="button" role="menuitem" data-lang="de"><span>Deutsch</span><small>DE</small></button>
+            <button type="button" role="menuitem" data-lang="zh"><span>中文</span><small>ZH</small></button>
+            <button type="button" role="menuitem" data-lang="ja"><span>日本語</span><small>JA</small></button>
+          </div>
+        </div>
+        <button class="outline-button" type="button" id="provider-login">تسجيل دخول</button>
+        <button class="icon-button menu-button" type="button" id="menu-button" aria-expanded="false" aria-label="فتح القائمة"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker"><span></span><span data-i18n="heroKicker">الخدمة المناسبة، أقرب مما تتخيل</span></div>
+          <h1 data-i18n-html="heroTitle">كل ما تحتاجه<br><em>أمامك الآن.</em></h1>
+          <p data-i18n="heroDescription">اطلب فنيًا موثوقًا في خدمتك. كهرباء، سباكة، تكييف، نجارة، دهانات، تنظيف، عزل، أقمار صناعية، أجهزة كمبيوتر والمزيد.</p>
+
+          <form class="service-search" id="service-search">
+            <label>
+              <span data-i18n="searchLabel">ما الخدمة التي تبحث عنها؟</span>
+              <input id="search-input" type="search" placeholder="مثال: سباك، كاميرات، تكييف..." autocomplete="off" data-i18n-placeholder="searchPlaceholder">
+            </label>
+            <button type="submit" aria-label="ابحث عن فني" data-i18n-aria="searchButton"><span data-i18n="searchButton">ابحث الآن</span><b aria-hidden="true">←</b></button>
+          </form>
+
+          <div class="hero-trust">
+            <div class="avatar-stack" aria-hidden="true"><span>م</span><span>ع</span><span>ن</span><span>+</span></div>
+            <div><strong>فنيون موثوقون ومتاحون قريبًا</strong><small>تقييمات حقيقية · تواصل مباشر · مواعيد مرنة</small></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo">
+            <img src="images/worker-main.jpg" alt="فني صيانة حقيقي أثناء العمل داخل منزل">
+          </div>
+          <div class="floating-card request-card">
+            <span class="floating-icon">✓</span>
+            <div><strong>تم تأكيد الطلب</strong><small>الفني في الطريق إليك</small></div>
+          </div>
+          <div class="floating-card rating-card">
+            <div class="rating-top"><strong>4.9</strong><span>★★★★★</span></div>
+            <small>متوسط تقييم الفنيين</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="container quick-categories" id="services">
+        <div class="quick-heading"><span>الخدمات الأكثر طلبًا</span><a href="#professionals">عرض الكل <b>←</b></a></div>
+        <div class="category-grid" id="category-grid">
+          <button class="category-card active" type="button" data-category="الكل"><span class="category-symbol">⌂</span><strong>الكل</strong><small>جميع التخصصات</small></button>
+          <button class="category-card" type="button" data-category="سباكة"><span class="category-symbol">◒</span><strong>سباكة</strong><small>إصلاح وتركيب</small></button>
+          <button class="category-card" type="button" data-category="كهرباء"><span class="category-symbol">ϟ</span><strong>كهرباء</strong><small>صيانة وتأمين</small></button>
+          <button class="category-card" type="button" data-category="تكييف"><span class="category-symbol">❄</span><strong>تكييف</strong><small>تنظيف وتركيب</small></button>
+          <button class="category-card" type="button" data-category="نجارة"><span class="category-symbol">⌁</span><strong>نجارة</strong><small>تصليح وتصنيع</small></button>
+          <button class="category-card" type="button" data-category="دهانات"><span class="category-symbol">◆</span><strong>دهانات</strong><small>تشطيبات ودهن</small></button>
+          <button class="category-card" type="button" data-category="تنظيف"><span class="category-symbol">✦</span><strong>تنظيف</strong><small>بيوت ومكاتب</small></button>
+          <button class="category-card" type="button" data-category="عزل"><span class="category-symbol">▣</span><strong>عزل</strong><small>مياه وأسقف</small></button>
+          <button class="category-card" type="button" data-category="أقمار"><span class="category-symbol">⌁</span><strong>أقمار</strong><small>تركيب وصيانة</small></button>
+          <button class="category-card" type="button" data-category="كمبيوتر"><span class="category-symbol">▣</span><strong>كمبيوتر</strong><small>صيانة وبرامج</small></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="professionals-section" id="professionals">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="section-kicker">قربنا إليك الخبرة</span><h2>فنيون موثوقون <em>في خدمتك</em></h2></div>
+          <div class="filter-control">
+            <label for="area-select">المنطقة</label>
+            <select id="area-select">
+              <option value="الكل">جميع المناطق</option>
+              <option value="شرم الشيخ">شرم الشيخ</option>
+              <option value="الدهب">الدهب</option>
+              <option value="نويبع">نويبع</option>
+            </select>
+          </div>
+        </div>
+        <div class="professionals-grid" id="professionals-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span>⌕</span><h3>لا توجد نتائج مطابقة</h3><p>جرّب تخصصًا آخر أو غيّر المنطقة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="container">
+        <div class="section-heading centered">
+          <div><span class="section-kicker">بثلاث خطوات بسيطة</span><h2>صلحناها لك <em>من البداية للنهاية</em></h2></div>
+        </div>
+        <div class="steps-grid">
+          <article><span class="step-number">01</span><div class="step-icon">⌕</div><h3>اختر الخدمة</h3><p>حدد نوع العطل أو المهمة والمنطقة التي تحتاج إليها.</p></article>
+          <article><span class="step-number">02</span><div class="step-icon">◎</div><h3>قارن الفنيين</h3><p>اطلع على التخصصات والتقييمات والتوفر قبل الاختيار.</p></article>
+          <article><span class="step-number">03</span><div class="step-icon">✓</div><h3>أكد الموعد</h3><p>احجز الزيارة واتبع حالة الطلب حتى اكتمال الخدمة.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tracking-section" id="tracking">
+      <div class="container tracking-grid">
+        <div class="tracking-copy">
+          <span class="section-kicker">تابع طلبك لحظة بلحظة</span>
+          <h2>أعرف أين وصل <em>فنيك؟</em></h2>
+          <p>أدخل رقم الطلب لمتابعة تأكيد الزيارة وحركة الفني وحتى اكتمال الصيانة.</p>
+          <form class="tracking-form" id="tracking-form">
+            <input id="tracking-code" type="text" placeholder="رقم الطلب مثل: SQ-1001" aria-label="رقم الطلب">
+            <button type="submit">تتبع الطلب <span>←</span></button>
+          </form>
+          <p class="tracking-feedback" id="tracking-feedback" aria-live="polite"></p>
+        </div>
+        <div class="tracking-card" id="tracking-card">
+          <div class="tracking-card-top"><span>رقم الطلب</span><strong id="tracked-code">SQ-1001</strong>          <small id="tracked-status" aria-live="polite">قيد التنفيذ</small></div>
+          <div class="tracking-steps">
+            <div class="tracked done"><span>✓</span><p><strong>تم الطلب</strong><small>تم استلام البيانات</small></p></div>
+            <div class="tracked done"><span>✓</span><p><strong>تم تأكيد الفني</strong><small>تم اختيار الشخص المناسب</small></p></div>
+            <div class="tracked current"><span>3</span><p><strong>الفني في الطريق</strong><small>الوصول خلال وقت الزيارة</small></p></div>
+            <div class="tracked"><span>4</span><p><strong>اكتمال الصيانة</strong><small>تأكيد الجودة والتقييم</small></p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container cta-grid">
+        <div><span class="section-kicker light">هل لديك مهارة؟</span><h2>حوّل خبرتك إلى <em>فرص عمل حقيقية.</em></h2><p>انضم للفنيين المسجلين، وأظهر مهاراتك للذين يحتاجونها قريبًا.</p></div>
+        <button class="cta-button" type="button" id="join-professional">انضم كفني <span>←</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand footer-logo" href="#top"><span class="brand-mark">س</span><span><strong>سوق الصيانة</strong><small>فنيون وخدمات موثوقة</small></span></a><p>منصة عربية تجمع أصحاب الخبرة والفنيين لخدمات الصيانة المنزلية الموثوقة.</p></div>
+      <div><strong>التنقل</strong><a href="#services">الخدمات</a><a href="#professionals">الفنيون</a><a href="#how-it-works">كيف يعمل؟</a></div>
+      <div><strong>تواصل معنا</strong><a href="mailto:hello@sooq-city.com">hello@sooq-city.com</a><a href="tel:+201000000000" dir="ltr">+20 100 000 0000</a></div>
+      <div><strong data-i18n="languages">اللغات</strong><button type="button" class="footer-language" data-lang="ar">العربية</button><button type="button" class="footer-language" data-lang="en">English</button><button type="button" class="footer-language" data-lang="fr">Français</button><button type="button" class="footer-language" data-lang="de">Deutsch</button><button type="button" class="footer-language" data-lang="zh">中文</button><button type="button" class="footer-language" data-lang="ja">日本語</button></div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="modal-backdrop" hidden></div>
+  <aside class="profile-modal" id="profile-modal" role="dialog" aria-modal="true" aria-labelledby="profile-name" hidden>
+    <button class="modal-close profile-close" type="button" id="profile-close" aria-label="إغلاق">×</button>
+    <div class="profile-hero"><img id="profile-image" src="images/person-mohamed.jpg" alt="صورة الفني"><div><span id="profile-category">كهرباء</span><h2 id="profile-name">محمد حسن</h2><div class="profile-rating" id="profile-rating">4.9 ★</div></div></div>
+    <div class="profile-stats"><div><strong id="profile-jobs">84</strong><span>خدمة مكتملة</span></div><div><strong id="profile-experience">8 سنوات</strong><span>خبرة ميدانية</span></div><div><strong>100–200 ج.م</strong><span>رسوم الانتقال</span></div></div>
+    <div class="profile-about"><h3>نبذة عن الفني</h3><p id="profile-about">فني موثوق يقدم خدمة سريعة وتنفيذًا آمنًا مع ضمان متابعة حالة الطلب حتى اكتمال العمل.</p></div>
+    <div class="profile-reviews"><h3>آراء العملاء</h3><blockquote>“وصل في الموعد وشرح العطل بوضوح، والتنفيذ كان مرتبًا.” <span>— عميل موثق</span></blockquote></div>
+    <button class="booking-submit profile-book" type="button" id="profile-book">احجز هذا الفني <span>←</span></button>
+  </aside>
+
+  <aside class="account-modal" id="account-modal" role="dialog" aria-modal="true" aria-labelledby="account-title" hidden>
+    <button class="modal-close" type="button" id="account-close" aria-label="إغلاق">×</button>
+    <div class="modal-header"><span>حساب سوق الصيانة</span><h2 id="account-title">تسجيل الدخول</h2></div>
+    <div class="account-tabs" role="tablist"><button class="active" type="button" data-role="عميل">عميل</button><button type="button" data-role="فني">فني</button><button type="button" data-role="إدارة">إدارة</button></div>
+    <form id="account-form"><label>البريد الإلكتروني أو رقم الهاتف<input type="text" id="account-user" required placeholder="example@email.com"></label><label>كلمة المرور<input type="password" id="account-password" required placeholder="••••••••"></label><button class="booking-submit" type="submit">دخول <span>←</span></button><p class="booking-feedback" id="account-feedback"></p></form>
+  </aside>
+
+  <aside class="booking-modal" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-title" hidden>
+    <button class="modal-close" type="button" id="modal-close" aria-label="إغلاق">×</button>
+    <div class="modal-header"><span>طلب خدمة</span><h2 id="booking-title">احجز خدمتك الآن</h2></div>
+    <form id="booking-form">
+      <label>التخصص<select id="booking-service"><option>سباكة</option><option>كهرباء</option><option>تكييف</option><option>نجارة</option><option>دهانات</option><option>تنظيف</option><option>عزل</option><option>أقمار صناعية</option><option>كمبيوتر وطابعات</option><option>كاميرات مراقبة</option></select></label>
+      <label>اسمك<input id="booking-name" type="text" placeholder="اكتب اسمك" required></label>
+      <label>رقم الهاتف<input id="booking-phone" type="tel" placeholder="01xxxxxxxxx" required></label>
+      <label>تفاصيل المشكلة<textarea id="booking-details" rows="4" placeholder="اذكر وصفًا مختصرًا للمشكلة..."></textarea></label>
+      <div class="transfer-fee"><span>رسوم الانتقال</span><strong>100–200 جنيه</strong><small>يحدد المبلغ النهائي حسب مسافة الزيارة</small></div>
+      <button class="booking-submit" type="submit">تأكيد الطلب <span>←</span></button>
+      <p class="booking-feedback" id="booking-feedback" aria-live="polite"></p>
+    </form>
+  </aside>
+</body>
+</html>
